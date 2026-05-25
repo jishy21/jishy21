@@ -40,5 +40,5 @@ I am pursuing entry-level IT support, help desk, desktop support, and junior sys
 
 ## Connect With Me
 
-- LinkedIn: [Add your LinkedIn profile link here]
+- LinkedIn: www.linkedin.com/in/joshua-morales-9174a6410
 - Email: josh4462850@gmail.com
