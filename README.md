@@ -1,64 +1,38 @@
-Hi, I'm Joshua Morales
+Joshua Morales
 
-I’m A+ and Security+ certified and looking for an entry-level role in IT support, help desk, desktop support, or systems administration. In my labs, I troubleshoot Windows endpoints and connectivity issues, manage user access, and write up symptoms, diagnostic steps, and resolutions in simulated support tickets. I bring three years of customer-facing experience to that work, including handling several requests at once and explaining procedures to new team members.
+**IT Support | Systems Administration | PowerShell Automation**
+
+[LinkedIn](https://www.linkedin.com/in/joshua-morales-9174a6410) · [Email](mailto:josh4462850@gmail.com)
+
+I’m pursuing entry-level IT support and junior systems administration roles. In my labs, I troubleshoot Windows and network issues, manage user access, and document my work in simulated support tickets. I bring three years of customer service experience, including resolving concerns during busy shifts and training new team members.
+
+**Certifications** · CompTIA A+ and CompTIA Security+
 
 ## Featured Projects
 
-### Microsoft 365 and Kipu Lifecycle Automation Lab · In progress
+### [IT Infrastructure Automation Toolkit](https://github.com/jishy21/it-infrastructure-automation-toolkit)
 
-I built a Power Automate prototype that logs synthetic onboarding and offboarding requests from Microsoft Forms to Excel. I replayed requests to see when duplicates appeared, fixed a mismatch between numeric and text response IDs, and tested how Microsoft Lists rejects duplicate keys. I also simulated an IT handoff and recovered a missing test request by hand.
+I built a menu-driven PowerShell toolkit for system inventory, endpoint health reports, network diagnostics, and Active Directory account audits. I tested it with a simulated DNS failure and checked whether the audit identified a disabled account.
 
-I’m designing the HR and IT approval steps, Microsoft 365 account and license handling, and a tracked process for Kipu EMR and Kipu Compliance access. The account-action draft remains disabled while I work through those steps.
+### [Microsoft 365 and Kipu Lifecycle Automation Lab](https://github.com/jishy21/m365-kipu-lifecycle-lab)(In Progress)
 
-### IT Infrastructure Automation Toolkit(https://github.com/jishy21/it-infrastructure-automation-toolkit)
-
-I built a menu-driven PowerShell toolkit for common support tasks. It collects system inventory, checks endpoint health, exports health reports, runs network diagnostics, and audits Active Directory user accounts. I tested it in my lab by simulating a DNS failure and checking whether the audit identified a disabled account.
+I built a Power Automate prototype that logs synthetic onboarding and offboarding requests from Microsoft Forms to Excel. I diagnosed a response ID mismatch that let duplicate rows through, then tested duplicate rejection in Microsoft Lists. The approval and account-action workflow is still in development, and the draft remains disabled.
 
 ### [Active Directory Help Desk Lab](https://github.com/josh4462850/active-directory-helpdesk-lab)
 
-I built a Windows Server 2019 domain in VirtualBox, created more than 20 lab accounts, and organized them with organizational units and security groups. I used simulated tickets to practice password resets, account unlocks, and permission changes, and applied Group Policy for password rules and drive mappings.
+I built a Windows Server 2019 domain in VirtualBox and provisioned more than 20 lab accounts. I used simulated tickets to practice password resets, account unlocks, and permission changes, and configured Group Policy for password rules and drive mappings.
 
-### [Microsoft 365 and Entra ID Admin Lab](https://github.com/josh4462850/microsoft-365-entra-admin-lab)
+## Additional Labs
 
-I practiced cloud identity administration in a Microsoft 365 lab, including user and group management, MFA, role-based access, and license assignment.
-
-### [Network Troubleshooting Lab](https://github.com/josh4462850/Network-Troubleshooting-Lab)
-
-I diagnosed DNS, DHCP, TCP/IP, and domain connectivity issues across multiple virtual machines. I documented the symptoms, tests, and fixes in a ticket format, with escalation notes where needed.
-
-### [Windows SIEM Threat Detection Lab](https://github.com/josh4462850/windows-siem-threat-detection-lab)
-
-I configured Windows log forwarding to Splunk Enterprise and used Sysmon and Windows Event Logs to investigate failed sign-ins, account changes, administrative group activity, and PowerShell events.
-
-### [Windows Endpoint Security Hardening Lab](https://github.com/josh4462850/Windows-Endpoint-Security-Hardening-Lab)
-
-I used Active Directory and Group Policy to practice least privilege, account policies, Windows Firewall rules, and other endpoint security settings.
-
-### VMware Virtualization Lab
-
-I provisioned virtual machines, used snapshots to preserve known-good configurations, and configured virtual networks to practice workstation and server support.
-
-## Certifications
-
-- CompTIA A+
-- CompTIA Security+
+- [Microsoft 365 and Entra ID Admin Lab](https://github.com/josh4462850/microsoft-365-entra-admin-lab) — Practiced user and group administration, MFA, role-based access, and license assignment.
+- [Network Troubleshooting Lab](https://github.com/josh4462850/Network-Troubleshooting-Lab) — Diagnosed DNS, DHCP, and domain connectivity across virtual machines and documented the fixes in ticket format.
+- [Windows SIEM Threat Detection Lab](https://github.com/josh4462850/windows-siem-threat-detection-lab) — Forwarded Windows logs to Splunk Enterprise and used Sysmon to investigate failed sign-ins, account changes, and PowerShell activity.
+- [Windows Endpoint Security Hardening Lab](https://github.com/josh4462850/Windows-Endpoint-Security-Hardening-Lab) — Applied Group Policy for least privilege, account policies, and Windows Firewall rules.
+- **VMware Virtualization Lab** — Provisioned virtual machines, used snapshots, and configured virtual networks for workstation and server support practice.
 
 ## Technical Skills
 
-- **Identity and access** — Active Directory, Microsoft Entra ID, user and group administration, password resets, account unlocks, and Group Policy
+- **Support and systems** — Windows 10/11, Windows Server 2019/2022, Ubuntu CLI, hardware and peripheral diagnostics, RDP, ticket documentation, and escalation
+- **Identity and administration** — Active Directory, Group Policy, Microsoft 365, and Microsoft Entra ID
 - **Automation and reporting** — PowerShell, Power Automate, Microsoft Forms, Excel, and Microsoft Lists
-- **Systems and virtualization** — Windows 10/11, Windows Server 2019/2022, Ubuntu CLI, VirtualBox, and VMware
-- **Network troubleshooting** — TCP/IP, DNS, DHCP, and domain connectivity
-- **Security monitoring** — Splunk, Sysmon, and Windows Event Logs
-- **Service desk** — Ticket documentation, escalation practices, hardware and peripheral diagnostics, and Remote Desktop (RDP)
-
-## Customer Service and Education
-
-- **The Cheesecake Factory, Busser / Server Assistant.** During peak shifts, I supported servers across up to eight tables at a time, resolved guest concerns, and trained new team members on floor procedures.
-- **Olive Garden and Abercrombie & Fitch.** I built experience communicating across teams and helping customers in busy restaurant and retail roles.
-- Associate of Arts, Medical Pathway — Hillsborough Community College.
-
-## Connect With Me
-
-- [LinkedIn](https://www.linkedin.com/in/joshua-morales-9174a6410)
-- [Email](josh4462850@gmail.com)
+- **Networking and monitoring** — TCP/IP, DNS, DHCP, Splunk, Sysmon, and Windows Event Logs
