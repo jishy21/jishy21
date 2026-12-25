@@ -10,7 +10,7 @@ I built a Power Automate prototype that logs synthetic onboarding and offboardin
 
 I’m designing the HR and IT approval steps, Microsoft 365 account and license handling, and a tracked process for Kipu EMR and Kipu Compliance access. The account-action draft remains disabled while I work through those steps.
 
-### IT Infrastructure Automation Toolkit (PowerShell)(https://github.com/jishy21/it-infrastructure-automation-toolkit)
+### IT Infrastructure Automation Toolkit(https://github.com/jishy21/it-infrastructure-automation-toolkit)
 
 I built a menu-driven PowerShell toolkit for common support tasks. It collects system inventory, checks endpoint health, exports health reports, runs network diagnostics, and audits Active Directory user accounts. I tested it in my lab by simulating a DNS failure and checking whether the audit identified a disabled account.
 
